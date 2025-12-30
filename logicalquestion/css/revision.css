@@ -1,0 +1,193 @@
+/**{
+	background-color:green;
+}	
+#special{
+	color:red;
+	font-size:bold;
+}
+ .highlight{
+	color:blue;
+}
+div~p{
+	
+	color:white;
+
+.box{
+	reen;border:1px solid red;
+	padding:2px;
+	margin:3px;
+	height:200px;
+	width:200px;
+	color:green;
+	font-size:bold;
+	text-align:center;
+	background-color:aqua;
+	visibility:hidden;
+	
+	
+}
+span{border:1px solid red;
+	padding:2px;
+	margin:3px;
+	height:200px;
+	width:200px;
+	color:green;
+	font-size:bold;
+	text-align:center;
+	background-color:red;
+	display:block;
+}
+	
+}
+/*
+div{
+	height:200px;
+	width:300px;
+	text-align:center;
+	font-size:40px;
+}
+.a{background-color:yellow;
+    float:left;
+     top:100px;
+    }
+
+.b{background-color:pink;}
+.c{background-color:green;}
+.d{background-color:skyblue;}	
+	
+
+ .b{
+	 position:relative;
+	 left:3cm;
+	 
+ }
+.c{
+	position:absolute;
+	top:50px;
+    left:300px;
+}
+.d{
+	position:fixed;
+	left:30px;
+	top:40px;
+
+div{
+	height:300px;
+	width:350px;
+	border:2px;
+	padding:10px;
+	background-color:red;
+	overflow-y:hidden;
+	white-space:nowrap;
+}
+.box1{
+	position:absolute;
+	top:50px;
+	left:50px;
+	width:100px;
+	height:100px;
+	background-color:red;
+	z-index:2;
+}
+.box2{
+	
+	position:absolute;
+	top:50px;
+	left:70px;
+	width:100px;
+	height:100px;
+	background-color:blue;
+	z-index:3;
+}
+.box3{position:absolute;
+	top:50px;
+	left:90px;
+	width:100px;
+	height:100px;
+	background-color:yellow;
+	z-index:4;
+}
+.box4{position:absolute;
+	top:50px;
+	left:150px;
+	width:100px;
+	height:100px;
+	background-color:green;
+	z-index:1;
+}
+.box5{position:absolute;
+	top:50px;
+	left:50px;
+	width:100px;
+	height:100px;
+	background-color:red;
+	z-index:1;
+}
+.box6{position:absolute;
+	top:50px;
+	left:50px;
+	width:100px;
+	height:100px;
+	background-color:pink;
+	z-index:6;
+}*/
+
+.box1 {
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    z-index: -;
+}
+
+.box2 {
+    position: absolute;
+    top: 50px;
+    left: 70px;
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    z-index: 6;
+}
+
+.box3 {
+    position: absolute;
+    top: 50px;
+    left: 90px;
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+    z-index: 5;
+}
+
+.box4 {
+    position: absolute;
+    top: 50px;
+    left: 150px;
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    z-index: 5;
+}
+
+.box5 {
+    position: absolute;
+    top: 50px;
+    left: 200px;  
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    z-index: ;
+}
+
+.box6 {
+    position: absolute;
+    top: 50px;
+    left: 200px;  
+    width: 100px;
+    height: 100px;
+    background-color: pink;
+    z-index: 1;
+}

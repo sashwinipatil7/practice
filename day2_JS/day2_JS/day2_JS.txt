@@ -1,0 +1,72 @@
+
+Summary :
+		Software Industry work 
+		
+		overall web application structure 
+		
+		popular technologies vs web application structure 
+		
+	
+	Javascript :
+		"Javascript is a single threaded synchronous dynamically typed partially object oriented client side scripting language 
+		used to create static as well as dyanmic web applications".
+		
+		Any language is used to perform the operations on the data. 
+		With HTML and CSS we can create skelaton but not possible to perform the operations.
+		
+		single threaded :
+			
+		synchronous:
+		
+		dynamically typed:
+		
+		partially object oriented:
+		
+		client side: 
+		
+		scripting language:
+			In software industry there are two types languages:
+				1. Programming Language 
+				2. Scripting Language
+				
+				To run any program :
+					There are two steps :
+						Compilation ==> converting our understandable code into machine language.
+						Execution ==> to execute the compiled code.
+						
+				1. Programming Language:
+					Programming Language need to follow above two stpes i.e. compilation and execution.
+					If any error in the code then your code will not be executed. 
+					e.g. Java, C, C++
+					
+				2. Scripting Language:
+					In a scripting language only one step is followed i.e. execution of the code.
+					In scripting language no compilation is required. 
+					Untill we are not getting the error our code will be executed properly till that point.
+					e.g Javascript, PHP 
+		
+		static and  dyanmic applications:
+			Static :
+				All the content of the web application will be written in the front end or client side. 
+				If I need to re use the content I need re-write it. 
+				If we need to do the modifcation in the data then we need to do it at multiple places one by one.
+				
+			Dynamic :
+				All the content of the web application will be handlled from data base section.
+				If I need to re use the content no need re-write it. We can ask for data multiple times from data base.
+				If we need to do the modifcation in the data then we need to do it at one place only i.e. data base.
+		
+		web applications: 
+			Web applications are softwares which can be run on web serevers.
+			We need any of the browser to connect with web applications.
+		
+		
+		
+		
+		
+		
+		
+	
+		
+		
+		

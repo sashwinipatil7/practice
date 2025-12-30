@@ -1,0 +1,97 @@
+<!--<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alert Box Example</title>
+</head>
+<body>
+    <button onclick="showAlert()">Click Me</button>
+
+    <script>
+        function showAlert() {
+            alert("Hello! This is an alert box.");
+        }
+    </script>
+</body>
+</html>
+DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src ="dialogbox.js"></script>
+</head>
+<body>
+    <h2>Dialog Boxes</h2>
+
+    <h3>1. Alert</h3>
+    <button onclick="onShowAlert()">Show Alert</button>
+
+    <h3>2. Confirm</h3>
+    <button onclick="onShowConfirm()">Show Confirm</button>
+
+    <h3>3. Prompt</h3>
+    <button onclick="onShowPrompt()">Show Prompt</button>
+
+</body>-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alert Box Example</title>
+</head>
+<body>
+    <button onclick="showAlert()">Click Me</button>
+
+    <script>
+        function showAlert() {
+            alert("Hello! This is an alert box.");
+        }
+    </script>
+</body>
+</html>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Admission Form</title>
+    <script>
+        function studentAdmission() {
+            let name = prompt("Enter Student Name:");
+            if (!name) {
+                alert("Name is required!");
+                return;
+            }
+
+            let age = prompt("Enter Student Age:");
+            if (!age || isNaN(age) || age <= 0) {
+                alert("Please enter a valid age!");
+                return;
+            }
+
+            let course = prompt("Enter Course Name:");
+            if (!course) {
+                alert("Course name is required!");
+                return;
+            }
+
+            let confirmSubmit = confirm(`Confirm Submission?\n\nName: ${name}\nAge: ${age}\nCourse: ${course}`);
+            if (confirmSubmit) {
+                alert("Admission Successful!");
+            } else {
+                alert("Admission Cancelled!");
+            }
+        }
+    </script>
+</head>
+<body>
+    <h2>Student Admission</h2>
+    <button onclick="studentAdmission()">apply now</button>
+</body>
+</html>

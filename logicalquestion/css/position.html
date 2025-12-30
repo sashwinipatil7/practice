@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Position Property</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        .container {
+            position: relative;
+            border: 2px solid black;
+            padding: 20px;
+            height: 500px;
+            margin-bottom: 50px;
+        }
+
+        .box {
+            width: 100px;
+            height: 100px;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        .static {
+            background-color: gray;
+            position: static;
+        }
+
+        .relative {
+            background-color: blue;
+            position: relative;
+            top: 20px;
+            left: 20px;
+        }
+
+        .absolute {
+            background-color: red;
+            position: absolute;
+            top: 20px;
+            right: 20px;
+        }
+
+        .fixed {
+            background-color: green;
+            position: fixed;
+            top: 10px;
+            right: 10px;
+        }
+
+        .sticky {
+            background-color: orange;
+            position: sticky;
+            top: 0px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>CSS Position Property Example</h2>
+    
+    <div class="container">
+        <h3>Static (Default)</h3>
+        <div class="box static">Static</div>
+    </div>
+
+    <div class="container">
+        <h3>Relative</h3>
+        <div class="box relative">Relative</div>
+    </div>
+
+    <div class="container">
+        <h3>Absolute</h3>
+        <div class="box absolute">Absolute</div>
+    </div>
+
+    <h3>Fixed (Always Visible)</h3>
+    <div class="box fixed">Fixed</div>
+
+    <div class="container">
+        <h3>Sticky (Scroll to see effect)</h3>
+        <div class="box sticky">Sticky</div>
+    </div>
+
+    <p>Scroll down to see how <strong>Fixed</strong> and <strong>Sticky</strong> positions behave.</p>
+
+</body>
+</html>

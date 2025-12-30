@@ -1,0 +1,44 @@
+let x =20;
+let y =30;
+var add= x+y;
+var sub= y-x;
+var mul =x*y;
+var div =y/x;
+console.log(add);
+console.log(sub);
+console.log(mul);
+console.log(div);
+var mod =y%x;
+console.log(mod);
+//increment operator
+//pre increment operator&post increment operator
+let pre increment =++x;
+//it will first do increment and the assign the output to left hand side
+console.log(pre increment);//21
+console.log(x);
+let post increment =y++;
+//it will assign the value to left hand sidefirst and then will do the increment
+console.log(post increment);//30
+console.log(y);
+//decrement operator
+//pre decrement and post decrement(--)
+var a=10;
+var b=20;
+let predecrement=--a;
+// it will first do decrement and the assign the output left side
+console.log(predecrment);
+console.log(a);
+let post decrement=b--;
+//it will assign the value to left side first and then will do the decrement
+console.log(post decrement);
+console.log(b);
+
+
+
+
+
+
+
+
+
+

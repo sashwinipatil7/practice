@@ -1,0 +1,22 @@
+/* Flex Container */
+.container {
+    display: flex;        
+    
+    
+	
+	
+	
+	}
+
+/* Flex Items */
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: steelblue;
+    color: white;
+    display: flex;
+    align-items: center;
+   
+    font-size: 18px;
+    border-radius: 10px;
+}
